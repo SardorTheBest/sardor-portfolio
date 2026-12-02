@@ -53,9 +53,6 @@ const ru = {
       kelajak: { name: 'AI-конкурсы · Келажак маркази', type: 'Образование · Лидерство', line: 'Образовательная и лидерская инициатива для школьников.', tags: ['Хакатоны', 'Обучение ИИ', 'Воркшопы', 'Лидерство'],
         task: 'Сделать искусственный интеллект доступным для сверстников: не страшным и не «магией», а рабочим инструментом.',
         result: 'Организация хакатонов и конкурсов по ИИ для школьников, обучение работе с нейросетями в рамках направления «Келажак маркази».' },
-      nova: { name: 'Nova TG Bot & AI Automation', type: 'Бот · Автоматизация', line: 'Умный Telegram-бот и пайплайн анимационного контента.', tags: ['Telegram Bot', 'Render', 'AI API', 'Автоматизация'],
-        task: 'Экономить время: превращать голосовые сообщения в текст и короткие дайджесты, а создание анимации сделать повторяемым процессом.',
-        result: 'Бот на Render с AI API: транскрибация голосовых сообщений и дайджесты. Плюс автоматизированный пайплайн создания анимационного контента.' },
     },
   },
   stack: {
@@ -64,7 +61,6 @@ const ru = {
       { h: 'ИИ и агенты', tags: ['Claude Code', 'AI-агенты', 'Вайбкодинг', 'Промпт-дизайн', 'AI API'] },
       { h: 'Веб-разработка', tags: ['React', 'Vite', 'Supabase', 'MapLibre', 'GitHub Actions', 'Vercel', 'Netlify'] },
       { h: '3D и моушн', tags: ['Three.js', '3D-сцены', 'Моушн-дизайн', 'Анимация'] },
-      { h: 'Боты и автоматизация', tags: ['Telegram', 'Render', 'Транскрибация', 'Пайплайны'] },
     ],
   },
   media: {
@@ -130,9 +126,6 @@ const uz = {
       kelajak: { name: 'AI tanlovlari · Kelajak markazi', type: "Ta'lim · Yetakchilik", line: "Maktab o'quvchilari uchun ta'lim va yetakchilik tashabbusi.", tags: ['Xakatonlar', "AI o'qitish", 'Workshoplar', 'Yetakchilik'],
         task: "Sun'iy intellektni tengdoshlar uchun qulay qilish: qo'rqinchli yoki «sehr» emas, balki ishchi vosita sifatida.",
         result: "Maktab o'quvchilari uchun AI bo'yicha xakaton va tanlovlar tashkil etish, «Kelajak markazi» yo'nalishida neyrotarmoqlar bilan ishlashni o'rgatish." },
-      nova: { name: 'Nova TG Bot & AI Automation', type: 'Bot · Avtomatlashtirish', line: "Aqlli Telegram-bot va animatsion kontent payplayni.", tags: ['Telegram Bot', 'Render', 'AI API', 'Avtomatlashtirish'],
-        task: "Vaqtni tejash: ovozli xabarlarni matn va qisqa dayjestlarga aylantirish, animatsiya yaratishni takrorlanadigan jarayonga aylantirish.",
-        result: "Render'da ishlaydigan, AI API ishlatadigan bot: ovozli xabarlarni transkripsiya qilish va dayjestlar. Shuningdek, animatsion kontent yaratishning avtomatlashtirilgan payplayni." },
     },
   },
   stack: {
@@ -141,7 +134,6 @@ const uz = {
       { h: 'AI va agentlar', tags: ['Claude Code', 'AI-agentlar', 'Vaybkoding', 'Prompt dizayn', 'AI API'] },
       { h: 'Veb-dasturlash', tags: ['React', 'Vite', 'Supabase', 'MapLibre', 'GitHub Actions', 'Vercel', 'Netlify'] },
       { h: '3D va motion', tags: ['Three.js', '3D-sahnalar', 'Motion-dizayn', 'Animatsiya'] },
-      { h: 'Botlar va avtomatlashtirish', tags: ['Telegram', 'Render', 'Transkripsiya', 'Payplaynlar'] },
     ],
   },
   media: {
@@ -207,9 +199,6 @@ const en = {
       kelajak: { name: 'AI contests · Kelajak Markazi', type: 'Education · Leadership', line: 'An educational and leadership initiative for students.', tags: ['Hackathons', 'AI teaching', 'Workshops', 'Leadership'],
         task: 'Make AI accessible to peers: not scary, not magic, but a practical tool.',
         result: 'Organizing AI hackathons and contests for students and teaching neural-network skills within Kelajak Markazi.' },
-      nova: { name: 'Nova TG Bot & AI Automation', type: 'Bot · Automation', line: 'A smart Telegram bot and an animated-content pipeline.', tags: ['Telegram Bot', 'Render', 'AI API', 'Automation'],
-        task: 'Save time: turn voice messages into text and short digests, and make animation a repeatable process.',
-        result: 'A Render-hosted bot with an AI API: voice transcription and digests, plus an automated animated-content pipeline.' },
     },
   },
   stack: {
@@ -218,7 +207,6 @@ const en = {
       { h: 'AI & agents', tags: ['Claude Code', 'AI agents', 'Vibe coding', 'Prompt design', 'AI API'] },
       { h: 'Web development', tags: ['React', 'Vite', 'Supabase', 'MapLibre', 'GitHub Actions', 'Vercel', 'Netlify'] },
       { h: '3D & motion', tags: ['Three.js', '3D scenes', 'Motion design', 'Animation'] },
-      { h: 'Bots & automation', tags: ['Telegram', 'Render', 'Transcription', 'Pipelines'] },
     ],
   },
   media: {

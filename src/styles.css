@@ -148,7 +148,7 @@ background:radial-gradient(circle,currentColor 1.3px,transparent 1.7px) 0 0/9px 
 @keyframes stamp{0%{transform:scale(1.25) rotate(-4deg)}100%{transform:none}}
 
 /* Стек */
-.stack-grid{display:grid;grid-template-columns:repeat(4,1fr);margin-top:46px;border-top:3px double var(--paper)}
+.stack-grid{display:grid;grid-template-columns:repeat(3,1fr);margin-top:46px;border-top:3px double var(--paper)}
 .scol{padding:26px clamp(12px,2vw,24px) 30px}
 .scol+.scol{border-left:1px solid rgba(233,228,214,.4)}
 .roman{font-family:var(--serif);font-weight:900;font-size:3.4rem;line-height:1;color:transparent;-webkit-text-stroke:1.2px var(--paper);display:block}
@@ -196,7 +196,7 @@ background:radial-gradient(circle,currentColor 1.3px,transparent 1.7px) 0 0/9px 
   .story:nth-child(3){border-left:0}.story:nth-child(4){border-left:1px solid var(--ink)}
   .roles{border-left:0}
   .stack-grid{grid-template-columns:1fr 1fr}
-  .scol:nth-child(3){border-left:0}
+  .scol:nth-child(3){border-left:0;grid-column:span 2;border-top:1px solid rgba(233,228,214,.4)}
   .case-cols{grid-template-columns:1fr}.case-cols>div+div{padding-left:0;border-left:0;border-top:1px solid var(--ink)}
 }
 @media(max-width:520px){

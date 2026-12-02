@@ -8,7 +8,7 @@ export const contacts = [
 ]
 
 // Порядок в карусели: сначала проекты с живыми превью.
-export const projectIds = ['yashna', 'solar', 'unix', 'sorovnoma', 'greenova', 'kelajak', 'nova']
+export const projectIds = ['yashna', 'solar', 'unix', 'sorovnoma', 'greenova', 'kelajak']
 
 // Скриншоты лежат в src/previews/ и вшиваются в сайт при сборке (работают без интернета и без сторонних хостов).
 const imgs = import.meta.glob('./previews/*.jpg', { eager: true, query: '?url', import: 'default' })
